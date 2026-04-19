@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/godbms.dir/link.d CMakeFiles/godbms.dir/src/main.cpp.o CMakeFiles/godbms.dir/src/mmap.cpp.o CMakeFiles/godbms.dir/src/freelist.cpp.o CMakeFiles/godbms.dir/src/btree.cpp.o CMakeFiles/godbms.dir/src/db.cpp.o -o godbms

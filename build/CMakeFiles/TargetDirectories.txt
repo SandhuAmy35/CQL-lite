@@ -1,0 +1,3 @@
+/home/posiedon/Desktop/Coding/C++DBMS/build/CMakeFiles/godbms.dir
+/home/posiedon/Desktop/Coding/C++DBMS/build/CMakeFiles/edit_cache.dir
+/home/posiedon/Desktop/Coding/C++DBMS/build/CMakeFiles/rebuild_cache.dir
